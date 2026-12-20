@@ -2,6 +2,10 @@
 
 A prank coaster that springs apart. It's a single print-in-place part with five hinged flaps and a rubber band that gets trapped inside during the print. I started with the flap mechanism on its own, and once it worked I added ridges and turned it into a coaster.
 
+![Exploding Coaster 3D model render](images/Exploding%20Coaster%20Render.webp)
+
+*Render of the 3D model with all five flaps open.*
+
 ## How it works
 
 - The five flaps are hinged and print already assembled.
